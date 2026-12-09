@@ -89,7 +89,7 @@
 + vi 修改文件 先按insert 然后修改 再按esc 再输入：wq
 
 + cp 复制文件
-
++ cp "/c/Users/aoi/Desktop/md/如何成为go学长.md" .
 
 ## github
 ### aoi-a233
